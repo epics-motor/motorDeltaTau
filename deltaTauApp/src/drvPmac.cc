@@ -96,6 +96,7 @@ int Pmac_num_cards = 0;
 
 /* Local data required for every driver; see "motordrvComCode.h" */
 #include	"motordrvComCode.h"
+#include <epicsStdio.h>
 
 /* --- Local data common to all Pmac drivers. --- */
 static char *Pmac_addrs = 0x0;	/* Base address of DPRAM. */
